@@ -28,6 +28,20 @@ resume around data engineering.
 | 12 | The phone icon renders as a broken glyph (□), and "linkedin" is bare link text | Removed the icon and wrote out the full LinkedIn URL (ATS-safe) |
 | 13 | "Master of Computer Applications" only | Added "(MCA)" abbreviation |
 
+### Revision: less .NET, plainer healthcare wording
+
+- **.NET:** removed .NET Core, ASP.NET MVC, microservices, and SOA from the skills and summary. C# stays as one
+  language in the list. The API bullet no longer names the framework. The 2011–2013 role is cut to one SQL bullet;
+  the job title stays ".NET Developer" because it was the actual title.
+- **Healthcare:** kept as a strength but no longer the headline. The headline now ends with "Cloud Data Migration"
+  instead of "Healthcare Payer Data". Domain knowledge is one "Domain" line at the bottom of the skills.
+- **Jargon removed:** EDI code list (820/834/835/…), CCA in the skills, PCP, PEND, Provider Directory attestations,
+  sanction and exclusion mandates, the KomodoFCB, Rule Manager, and Lookup Manager names, premium billing, and
+  utilization management.
+- **Rewording:** bullets now describe data work in general terms (e.g. "vendor data integration," "payment data
+  pipeline"), so they read well for data engineering roles outside healthcare too.
+- **For a health plan or health-tech job:** the more domain-heavy wording is in git history (commit `83a9c69`).
+
 No new claims were added. Every bullet is a reworded version of something in the original.
 
 ## Recommended for v2 (needs input from you; not added, to avoid inventing anything)
